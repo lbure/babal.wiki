@@ -1,0 +1,77 @@
+- This is a bullet list.
+
+- Bullets can be "*", "+", or "-".
+
+1. This is an enumerated list.
+
+2. Enumerators may be arabic numbers, letters, or roman
+   numerals.
+
+what
+    Definition lists associate a term with a definition.
+
+how
+    The term is a one-line phrase, and the definition is one
+    or more paragraphs or body elements, indented relative to
+    the term.
+
+:what:  Field lists map field names to field bodies, like
+       database records.  They are often part of an extension
+       syntax.
+
+:how:  The field marker is a colon, the field name, and a
+      colon.
+
+      The field body may contain one or more body elements,
+      indented relative to the field marker.
+
+
+-a            command-line option "a"
+-b file       options can have arguments
+              and long descriptions
+--long        options can be long also
+--input=file  long options can also have
+              arguments
+/V            DOS/VMS-style options too
+
+>>> print 'Python-specific usage examples; begun with ">>>"'
+Python-specific usage examples; begun with ">>>"
+>>> print '(cut and pasted from interactive Python sessions)'
+(cut and pasted from interactive Python sessions)
+
+.. [1] A footnote contains body elements, consistently
+   indented by at least 3 spaces.
+
+.. [CIT2002] Just like a footnote, except the label is
+   textual.
+
+.. Comments begin with two dots and a space.  Anything may
+   follow, except for the syntax of footnotes/citations,
+   hyperlink targets, directives, or substitution definitions.
+
+                                                      
+source code again                                               
+                                                                
+.. code-block:: c                                               
+    :linenos:                                                   
+    :emphasize-lines: 3,6                                       
+                                                                
+    void foo()                                                  
+    {                                                                                            
+        int i;                                                  
+                                                                
+        for(i=0; i<10; i++)                                     
+            printf("i: %d\n", a);                               
+    }     
+
+I like eat |apple| very much.                                   
+                                                                
+.. |apple| replace:: 苹果  
+
+
+orem ipsum [#f1]_ dolor sit amet ... [#f2]_                    
+                                                                
+Footnotes                                                       
+                                                                
+.. [#f1] Text of the first footnote.                            
+.. [#f2] Text of the second footnote. 
